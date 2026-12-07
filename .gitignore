@@ -1,0 +1,19 @@
+# Python and local development
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
